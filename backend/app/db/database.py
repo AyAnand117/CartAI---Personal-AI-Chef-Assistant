@@ -4,6 +4,7 @@ from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
 
 from app.db.base import Base
+import app.models
 
 # Backen Directory
 BASE_DIR = Path(__file__).resolve().parents[2]

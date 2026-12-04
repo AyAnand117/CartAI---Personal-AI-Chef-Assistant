@@ -5,8 +5,6 @@ from sqlalchemy.orm import Session
 from app.core.config import settings
 from app.db.database import get_db
 
-from app.core.config import settings
-
 router = APIRouter()
 
 @router.get("/health",tags=["Health"])
